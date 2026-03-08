@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "data": {
+    "stores": [
+      {
+        "id": "metro_001",
+        "name": "METRO",
+        "logo_url": "https://cdn.petushka.ru/partners/metro/logo.png",
+        "external_link": "https://metro-cc.ru/delivery?ref=petrushka-app",
+        "delivery_time": "Ближайшая доставка сегодня 21:00-23:00"
+      },
+      {
+        "id": "ashan_001", 
+        "name": "Ашан",
+        "logo_url": "https://cdn.petushka.ru/partners/ashan/logo.png",
+        "external_link": "https://ashan.ru/delivery",
+        "delivery_time": "Ближайшая доставка сегодня 18:00-20:00"
+      },
+      {
+        "id": "vkusvill_001",
+        "name": "ВкусВилл", 
+        "logo_url": "https://cdn.petushka.ru/partners/vkusvill/logo.png",
+        "external_link": "https://vkusvill.ru/dostavka",
+        "delivery_time": "Быстрая доставка от 20 до 60 минут"
+      },
+      {
+        "id": "victoria_001",
+        "name": "Виктория",
+        "logo_url": "https://cdn.petushka.ru/partners/victoria/logo.png", 
+        "external_link": "https://victoria.ru/delivery",
+        "delivery_time": "Ближайшая доставка сегодня 17:00-19:00"
+      }
+    ],
+    "pagination": {
+      "current_page": 1,
+      "total_pages": 1,
+      "total_stores": 4
+    }
+  },
+  "meta": {
+    "request_id": "req_partners_20260308",
+    "timestamp": "2026-03-08T18:58:00+05:00"
+  }
+}

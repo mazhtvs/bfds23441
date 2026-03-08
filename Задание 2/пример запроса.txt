@@ -1,0 +1,4 @@
+GET /api/v1/partners/stores?page=1&lat=56.8389&lng=60.6057 HTTP/1.1
+Host: api.petrushka-zelenaya.ru
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvZSBEb2UiLCJhZG1pbiI6dHJ1ZSwiaWF0IjoxNTE2MjM5MDIyfQ.SdUMMAsFFk83SHyqGjfQ1pt8v_8t4WZku5Ty3CLMa
+Accept: application/json
